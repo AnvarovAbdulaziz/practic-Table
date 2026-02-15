@@ -1,0 +1,22 @@
+tr , td , th {
+    border: 3px solid black;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 30px;
+    background-color: aquamarine;
+}
+th {
+    color: rgb(255, 0, 0);
+    border: 1px solid black;
+}
+table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    height: 220px;
+    width: 1000px;
+}
+caption {
+    font-size: 30px;
+    font-weight: bold;
+    border: 1px solid black;
+}
